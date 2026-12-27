@@ -66,7 +66,7 @@ A portfolio risk platform for students and new investors. My final-year project.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://mcswe.vercel.app/#projects"><img src="images/trading-floor.jpg" alt="Trading Floor: coming soon" width="100%"></a>
+<a href="https://trading-floor-xi.vercel.app"><img src="images/trading-floor.jpg" alt="Trading Floor: coming soon" width="100%"></a>
 
 ### Trading Floor (in progress)
 
@@ -77,7 +77,7 @@ A multiplayer trading game: everyone trades live against one shared order book.
 
 `Go` `WebSocket` `TypeScript`
 
-[Watch the trailer](https://mcswe.vercel.app/#projects) · Code not public yet
+[Try a sample round](https://trading-floor-xi.vercel.app) · Code not public yet
 
 </td>
 </tr>
